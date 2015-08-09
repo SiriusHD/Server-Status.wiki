@@ -15,5 +15,5 @@ and upload it.
 ## # It's done ! #YAY!
 
 Now go on http://domaineexemple.com/status
-if you dont have domaine it's your IP like xx.xx.xx.xx
+if you dont have domaine it's your IP like http://xx.xx.xx.xx/status
 ## # and enjoy!
